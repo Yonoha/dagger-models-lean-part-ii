@@ -8,6 +8,7 @@ pending.
 
 ## Start here
 
+- **[Paper (arXiv)](https://arxiv.org/abs/2609.06935)**.
 - **[English catalogue of Theorems A, B, C and major results (PDF)](docs/formalization-companion/part2-lean-formalization-companion-en.pdf)**.
 - **[Fixed paper-facing release: v0.1.0-rc2](https://github.com/Yonoha/dagger-models-lean-part-ii/releases/tag/v0.1.0-rc2)**.
 - [Main A/B/C entry points](lean/MainTheoremsPartII.lean).
